@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-hunter"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Hunter.io API v2 client for Laravel for Rust: domain search, email finder and verifier, email count, account, leads, leads lists and campaigns"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-hunter"
+keywords = ["laravel", "hunter", "email-finder", "sales", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
