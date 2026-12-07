@@ -2,6 +2,10 @@
 
 # Laravel Rust Hunter
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-hunter?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-hunter/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-hunter/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-hunter/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-hunter?style=flat-square)](LICENSE.md)
+
 [Hunter.io](https://hunter.io/) API v2 client for [Laravel for Rust](https://laravel.com/rust): domain search, email finder and verifier, email count, account, leads, leads lists and campaigns.
 
 Rust port of [jeffersongoncalves/laravel-hunter](https://github.com/jeffersongoncalves/laravel-hunter).
