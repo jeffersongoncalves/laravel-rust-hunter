@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-hunter](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-hunter = { git = "https://github.com/jeffersongoncalves/laravel-rust-hunter" }
+laravel-rust-hunter = "0.1"
 ```
 
 ```rust
